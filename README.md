@@ -68,6 +68,8 @@ For lack of a better designator, these projects are well known, or compiles exis
  - https://github.com/rochus-keller/Oberon/
  Oberon
  - (*) https://github.com/wu-lang/wu Slightly Rusty with classes and traits
+ - https://github.com/zziccardi/sapphire
+   Sapphire, static language with systems-level memory safety (compiles to Lua, Python, & native code)
 
 ### Javascript
  - (*) https://github.com/PaulBernier/castl
